@@ -1,0 +1,38 @@
+{
+  "name": "fb2yt",
+  "version": "0.1.0",
+  "type": "module",
+  "private": true,
+  "bin": {
+    "fb2yt": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "dev": "tsx src/cli.ts",
+    "fb2yt": "tsx src/cli.ts",
+    "lint": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "better-sqlite3": "^9.4.0",
+    "commander": "^11.1.0",
+    "csv-parse": "^5.5.6",
+    "dotenv": "^16.4.5",
+    "googleapis": "^131.0.0",
+    "handlebars": "^4.7.8",
+    "luxon": "^3.4.4",
+    "p-queue": "^8.0.1",
+    "undici": "^6.19.6"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.10",
+    "@types/node": "^22.7.4",
+    "@vitest/coverage-v8": "^2.1.1",
+    "ts-node": "^10.9.2",
+    "tslib": "^2.7.0",
+    "tsx": "^4.17.0",
+    "typescript": "^5.4.5",
+    "vitest": "^2.1.1"
+  }
+}

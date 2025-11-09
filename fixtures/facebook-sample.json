@@ -1,0 +1,17 @@
+[
+  {
+    "id": "vid_1",
+    "permalink_url": "https://facebook.com/posts/1",
+    "description": "Sunday sermon about Romans.",
+    "title": "Romans 8",
+    "length": 120,
+    "content_tags": ["Romans", "Faith"]
+  },
+  {
+    "id": "vid_2",
+    "permalink_url": "https://facebook.com/posts/2",
+    "description": "Quick devo",
+    "length": 45,
+    "content_tags": []
+  }
+]
